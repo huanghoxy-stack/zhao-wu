@@ -1,6 +1,6 @@
 {
   "expo": {
-    "name": "zhaowu",
+    "name": "找物",
     "slug": "zhaowu",
     "version": "1.0.0",
     "orientation": "portrait",
@@ -16,10 +16,36 @@
         "backgroundImage": "./assets/android-icon-background.png",
         "monochromeImage": "./assets/android-icon-monochrome.png"
       },
-      "predictiveBackGestureEnabled": false
+      "predictiveBackGestureEnabled": false,
+      "package": "com.hoxy.zhaowu",
+      "permissions": [
+        "android.permission.CAMERA",
+        "android.permission.RECORD_AUDIO"
+      ]
     },
     "web": {
       "favicon": "./assets/favicon.png"
-    }
+    },
+    "plugins": [
+      "expo-sqlite",
+      [
+        "expo-camera",
+        {
+          "cameraPermission": "需要相机权限来拍照记录物品位置"
+        }
+      ],
+      [
+        "expo-image-picker",
+        {
+          "photosPermission": "需要相册权限来选择物品照片"
+        }
+      ]
+    ],
+    "extra": {
+      "eas": {
+        "projectId": "d24eeab6-3c5b-412b-865c-62a2c0296e4f"
+      }
+    },
+    "owner": "hoxy"
   }
 }
